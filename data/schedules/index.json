@@ -1,19 +1,19 @@
 {
   "schema": "schedule-index/1",
-  "generated_at": "2026-12-23T11:58:43Z",
+  "generated_at": "2026-12-23T22:20:25Z",
   "stale_after_hours": 36,
   "utilities": [
     {
       "utility": "DPDC",
       "coverage_level": "feeder",
       "status": "fresh",
-      "latest_date": "2026-12-23",
+      "latest_date": "2026-12-24",
       "claim_count": 432,
-      "retrieved_at": "2026-12-22T22:33:47Z",
+      "retrieved_at": "2026-12-23T22:20:25Z",
       "source_url": "https://dpdc.org.bd/site/nocs/load_shedding",
       "stale_after_hours": 36,
       "message": "36 of 36 zone sheets read: 19 digital, 17 scanned and read by OCR",
-      "content_changed_at": "2026-12-22T22:33:47Z",
+      "content_changed_at": "2026-12-23T22:20:25Z",
       "division_count": 24,
       "feeder_count": 411,
       "tls_verified": true,
